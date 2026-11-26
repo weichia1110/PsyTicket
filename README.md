@@ -1,1 +1,1 @@
-# PsyTucket
+# PsyTicket
