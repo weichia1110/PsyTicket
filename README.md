@@ -1,4 +1,3 @@
-# PsyTicket
 # PsyBot
 
 PsyBot 是使用 discord.js v14 的 Discord bot，包含客服單、加入歡迎卡片與語音音樂播放。
