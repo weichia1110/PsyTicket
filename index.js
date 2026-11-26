@@ -1,4 +1,3 @@
-@ -1,7 +1,12 @@
 require('dotenv').config();
 const fs = require('node:fs');
 const path = require('node:path');
@@ -11,7 +10,8 @@ const {
   Events,
   ChannelType,
   PermissionFlagsBits,
-@ -22,8 +27,30 @@ const LOG_CHANNEL_NAME = 'ticket-log';           // 紀錄頻道名稱
+
+@@ -22,8 +27,30 @@ const LOG_CHANNEL_NAME = 'ticket-log';           // 紀錄頻道名稱
 const TOPIC_PREFIX = 'ticket-owner:';            // 用頻道主題記錄開單者，免資料庫
 const STAFF_ROLE_ID = process.env.STAFF_ROLE_ID || null;           // 選填：客服身分組
 const TICKET_CATEGORY_ID = process.env.TICKET_CATEGORY_ID || null; // 選填：ticket 放在哪個分類
@@ -43,7 +43,9 @@ function renderWelcome(template, member) {
 
 // ====== 工具函式 ======
 function getLogChannel(guild) {
-@ -65,6 +92,17 @@ const commands = [
+
+
+@@ -65,6 +92,17 @@ const commands = [
     .setDefaultMemberPermissions(PermissionFlagsBits.Administrator)
     .setDMPermission(false)
     .toJSON(),
@@ -61,7 +63,8 @@ function getLogChannel(guild) {
 ];
 
 async function registerCommands(guild) {
-@ -77,16 +115,136 @@ async function registerCommands(guild) {
+
+@@ -77,16 +115,136 @@ async function registerCommands(guild) {
 }
 
 client.once(Events.ClientReady, async (c) => {
