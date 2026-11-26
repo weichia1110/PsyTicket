@@ -1,7 +1,7 @@
 {
-  "name": "psybot",
+  "name": "psyticket",
   "version": "1.0.0",
-  "description": "PsyBot - Discord community and ticket bot",
+  "description": "PsyTicket - Discord ticket bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
@@ -10,9 +10,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@discordjs/voice": "^0.18.0",
     "discord.js": "^14.16.3",
-    "dotenv": "^16.4.5",
-    "play-dl": "^1.9.7"
+    "dotenv": "^16.4.5"
   }
 }
